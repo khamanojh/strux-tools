@@ -1,0 +1,7 @@
+# 生徒の授業レポート(個人情報を含む)と、実行時に書き換わる記録
+examples.txt
+stats.json
+
+# その他
+__pycache__/
+.DS_Store
